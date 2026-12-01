@@ -1,0 +1,9 @@
+paper	tag	version_commit	release_id	github_published_utc	checked_utc	release_url
+P01	v0.1.0	3b251d8550a7cfd1e800dcc65e9a558d5d52a62d	465143568	2026-12-01T17:38:18Z	2026-12-01T19:15:58+00:00	https://github.com/WKJye/broom-tree-extrema/releases/tag/v0.1.0
+P02	v0.1.0	d22011eedb3e0245d9ddc0c4d4e8fec31e04b68b	465205657	2026-12-01T18:15:45Z	2026-12-01T19:15:58+00:00	https://github.com/WKJye/tree-balance-optimization/releases/tag/v0.1.0
+P03	v0.1.0	6e1813661b0975e46d9e99de1f2785442e1f3edc	465216067	2026-12-01T18:24:38Z	2026-12-01T19:15:58+00:00	https://github.com/WKJye/random-tree-balance-limits/releases/tag/v0.1.0
+P04	v0.1.0	eab158e9c537b6f691318102dff8681b7f7f49dc	465203326	2026-12-01T18:14:07Z	2026-12-01T19:15:59+00:00	https://github.com/WKJye/tree-shape-abundance-coupling/releases/tag/v0.1.0
+P05	v0.1.0	7c190152c5d5c29af2567e82ceff0ef0abc7559a	465202701	2026-12-01T18:13:48Z	2026-12-01T19:15:59+00:00	https://github.com/WKJye/clone-tree-evolution-limits/releases/tag/v0.1.0
+P06	v0.1.0	dc9c0bd31d7932158989a1dcf2d95631efc3753a	465203607	2026-12-01T18:14:15Z	2026-12-01T19:15:59+00:00	https://github.com/WKJye/clone-tree-observation-laws/releases/tag/v0.1.0
+P07	v0.1.0	e7c3e678d48a79a07fa23015eda3436f6362ab4a	465207692	2026-12-01T18:17:26Z	2026-12-01T19:16:01+00:00	https://github.com/WKJye/tree-balance-pruning-robustness/releases/tag/v0.1.0
+P08	v0.1.0	b463d6ceb12cdacedc2a36a82e626b29f5e22144	465208238	2026-12-01T18:17:54Z	2026-12-01T19:16:01+00:00	https://github.com/WKJye/tree-balance-inference/releases/tag/v0.1.0

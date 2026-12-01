@@ -1,0 +1,140 @@
+paper	number	type	tex_label_or_section	public_location
+P01	1	section	Introduction	https://github.com/WKJye/broom-tree-extrema/blob/3b251d8550a7cfd1e800dcc65e9a558d5d52a62d/manuscript/sections/introduction.tex#L1
+P01	2	section	Trees, masses and entropy	https://github.com/WKJye/broom-tree-extrema/blob/3b251d8550a7cfd1e800dcc65e9a558d5d52a62d/manuscript/sections/introduction.tex#L58
+P01	2.1	definition		https://github.com/WKJye/broom-tree-extrema/blob/3b251d8550a7cfd1e800dcc65e9a558d5d52a62d/manuscript/sections/introduction.tex#L68
+P01	2.2	definition		https://github.com/WKJye/broom-tree-extrema/blob/3b251d8550a7cfd1e800dcc65e9a558d5d52a62d/manuscript/sections/introduction.tex#L84
+P01	3	section	Global minimizers for prescribed leaf weights	https://github.com/WKJye/broom-tree-extrema/blob/3b251d8550a7cfd1e800dcc65e9a558d5d52a62d/manuscript/sections/global.tex#L1
+P01	3.1	theorem	thm:global	https://github.com/WKJye/broom-tree-extrema/blob/3b251d8550a7cfd1e800dcc65e9a558d5d52a62d/manuscript/sections/global.tex#L3
+P01	3.2	lemma	lem:chord	https://github.com/WKJye/broom-tree-extrema/blob/3b251d8550a7cfd1e800dcc65e9a558d5d52a62d/manuscript/sections/global.tex#L22
+P01	3.3	corollary	cor:no-star	https://github.com/WKJye/broom-tree-extrema/blob/3b251d8550a7cfd1e800dcc65e9a558d5d52a62d/manuscript/sections/global.tex#L176
+P01	4	section	Uniqueness and head size for equal weights	https://github.com/WKJye/broom-tree-extrema/blob/3b251d8550a7cfd1e800dcc65e9a558d5d52a62d/manuscript/sections/equal.tex#L1
+P01	4.1	theorem	thm:equal	https://github.com/WKJye/broom-tree-extrema/blob/3b251d8550a7cfd1e800dcc65e9a558d5d52a62d/manuscript/sections/equal.tex#L15
+P01	5	section	A single heavy leaf	https://github.com/WKJye/broom-tree-extrema/blob/3b251d8550a7cfd1e800dcc65e9a558d5d52a62d/manuscript/sections/phase.tex#L1
+P01	5.1	theorem	thm:crossing	https://github.com/WKJye/broom-tree-extrema/blob/3b251d8550a7cfd1e800dcc65e9a558d5d52a62d/manuscript/sections/phase.tex#L19
+P01	5.2	lemma	lem:challenger	https://github.com/WKJye/broom-tree-extrema/blob/3b251d8550a7cfd1e800dcc65e9a558d5d52a62d/manuscript/sections/phase.tex#L114
+P01	5.3	lemma	lem:adjacent	https://github.com/WKJye/broom-tree-extrema/blob/3b251d8550a7cfd1e800dcc65e9a558d5d52a62d/manuscript/sections/phase.tex#L131
+P01	5.4	theorem	thm:jump	https://github.com/WKJye/broom-tree-extrema/blob/3b251d8550a7cfd1e800dcc65e9a558d5d52a62d/manuscript/sections/phase.tex#L160
+P01	5.5	proposition	prop:exact-thresholds	https://github.com/WKJye/broom-tree-extrema/blob/3b251d8550a7cfd1e800dcc65e9a558d5d52a62d/manuscript/sections/phase.tex#L214
+P01	6	section	Asymptotics of the critical weights	https://github.com/WKJye/broom-tree-extrema/blob/3b251d8550a7cfd1e800dcc65e9a558d5d52a62d/manuscript/sections/asymptotics.tex#L1
+P01	6.1	theorem	thm:handle	https://github.com/WKJye/broom-tree-extrema/blob/3b251d8550a7cfd1e800dcc65e9a558d5d52a62d/manuscript/sections/asymptotics.tex#L7
+P01	6.2	theorem	thm:first-asymptotic	https://github.com/WKJye/broom-tree-extrema/blob/3b251d8550a7cfd1e800dcc65e9a558d5d52a62d/manuscript/sections/asymptotics.tex#L67
+P01	6.3	theorem	thm:last-asymptotic	https://github.com/WKJye/broom-tree-extrema/blob/3b251d8550a7cfd1e800dcc65e9a558d5d52a62d/manuscript/sections/asymptotics.tex#L159
+P01	7	section	A growing weight on a heterogeneous background	https://github.com/WKJye/broom-tree-extrema/blob/3b251d8550a7cfd1e800dcc65e9a558d5d52a62d/manuscript/sections/heterogeneous.tex#L1
+P01	7.1	theorem	thm:hetero-limit	https://github.com/WKJye/broom-tree-extrema/blob/3b251d8550a7cfd1e800dcc65e9a558d5d52a62d/manuscript/sections/heterogeneous.tex#L17
+P01	7.2	proposition	prop:hetero-switch	https://github.com/WKJye/broom-tree-extrema/blob/3b251d8550a7cfd1e800dcc65e9a558d5d52a62d/manuscript/sections/heterogeneous.tex#L61
+P01	8	section	Computing the minimizers and certifying the diagram	https://github.com/WKJye/broom-tree-extrema/blob/3b251d8550a7cfd1e800dcc65e9a558d5d52a62d/manuscript/sections/computation.tex#L1
+P01	9	section	Formal verification and reproducibility	https://github.com/WKJye/broom-tree-extrema/blob/3b251d8550a7cfd1e800dcc65e9a558d5d52a62d/manuscript/sections/discussion.tex#L1
+P01	10	section	Discussion	https://github.com/WKJye/broom-tree-extrema/blob/3b251d8550a7cfd1e800dcc65e9a558d5d52a62d/manuscript/sections/discussion.tex#L24
+P02	1	section	Introduction	https://github.com/WKJye/tree-balance-optimization/blob/d22011eedb3e0245d9ddc0c4d4e8fec31e04b68b/manuscript/main.tex#L25
+P02	2	section	Score and admissible trees	https://github.com/WKJye/tree-balance-optimization/blob/d22011eedb3e0245d9ddc0c4d4e8fec31e04b68b/manuscript/main.tex#L30
+P02	3	section	Optimization with mass-bearing ancestors	https://github.com/WKJye/tree-balance-optimization/blob/d22011eedb3e0245d9ddc0c4d4e8fec31e04b68b/manuscript/sections/free.tex#L1
+P02	3.1	theorem	thm:dp	https://github.com/WKJye/tree-balance-optimization/blob/d22011eedb3e0245d9ddc0c4d4e8fec31e04b68b/manuscript/sections/free.tex#L3
+P02	3.2	theorem	thm:group	https://github.com/WKJye/tree-balance-optimization/blob/d22011eedb3e0245d9ddc0c4d4e8fec31e04b68b/manuscript/sections/free.tex#L29
+P02	3.3	theorem	thm:heavy	https://github.com/WKJye/tree-balance-optimization/blob/d22011eedb3e0245d9ddc0c4d4e8fec31e04b68b/manuscript/sections/free.tex#L47
+P02	4	section	What a partially resolved tree determines	https://github.com/WKJye/tree-balance-optimization/blob/d22011eedb3e0245d9ddc0c4d4e8fec31e04b68b/manuscript/sections/refine.tex#L1
+P02	4.1	theorem	thm:refine	https://github.com/WKJye/tree-balance-optimization/blob/d22011eedb3e0245d9ddc0c4d4e8fec31e04b68b/manuscript/sections/refine.tex#L3
+P02	4.2	theorem	thm:width	https://github.com/WKJye/tree-balance-optimization/blob/d22011eedb3e0245d9ddc0c4d4e8fec31e04b68b/manuscript/sections/refine.tex#L20
+P02	5	section	Relative placement, clades and rooted triples	https://github.com/WKJye/tree-balance-optimization/blob/d22011eedb3e0245d9ddc0c4d4e8fec31e04b68b/manuscript/sections/triples.tex#L1
+P02	5.1	theorem	thm:triples	https://github.com/WKJye/tree-balance-optimization/blob/d22011eedb3e0245d9ddc0c4d4e8fec31e04b68b/manuscript/sections/triples.tex#L4
+P02	5.2	theorem	thm:missing	https://github.com/WKJye/tree-balance-optimization/blob/d22011eedb3e0245d9ddc0c4d4e8fec31e04b68b/manuscript/sections/triples.tex#L30
+P02	6	section	Full-score feasibility and constrained minimization	https://github.com/WKJye/tree-balance-optimization/blob/d22011eedb3e0245d9ddc0c4d4e8fec31e04b68b/manuscript/sections/reductions.tex#L1
+P02	6.1	theorem	thm:matching	https://github.com/WKJye/tree-balance-optimization/blob/d22011eedb3e0245d9ddc0c4d4e8fec31e04b68b/manuscript/sections/reductions.tex#L2
+P02	6.2	proposition	prop:gap	https://github.com/WKJye/tree-balance-optimization/blob/d22011eedb3e0245d9ddc0c4d4e8fec31e04b68b/manuscript/sections/reductions.tex#L25
+P02	6.3	theorem	thm:packing	https://github.com/WKJye/tree-balance-optimization/blob/d22011eedb3e0245d9ddc0c4d4e8fec31e04b68b/manuscript/sections/reductions.tex#L32
+P02	6.4	proposition	prop:forbid	https://github.com/WKJye/tree-balance-optimization/blob/d22011eedb3e0245d9ddc0c4d4e8fec31e04b68b/manuscript/sections/reductions.tex#L47
+P02	6.5	theorem	thm:schedule	https://github.com/WKJye/tree-balance-optimization/blob/d22011eedb3e0245d9ddc0c4d4e8fec31e04b68b/manuscript/sections/reductions.tex#L54
+P02	7	section	Scope and verification	https://github.com/WKJye/tree-balance-optimization/blob/d22011eedb3e0245d9ddc0c4d4e8fec31e04b68b/manuscript/main.tex#L49
+P03	1	section	The sampling question	https://github.com/WKJye/random-tree-balance-limits/blob/6e1813661b0975e46d9e99de1f2785442e1f3edc/manuscript/main.tex#L36
+P03	2	section	Heterogeneous abundances under PDA	https://github.com/WKJye/random-tree-balance-limits/blob/6e1813661b0975e46d9e99de1f2785442e1f3edc/manuscript/sections/weighted.tex#L1
+P03	2.1	theorem	thm:weak	https://github.com/WKJye/random-tree-balance-limits/blob/6e1813661b0975e46d9e99de1f2785442e1f3edc/manuscript/sections/weighted.tex#L9
+P03	2.2	proposition	prop:span	https://github.com/WKJye/random-tree-balance-limits/blob/6e1813661b0975e46d9e99de1f2785442e1f3edc/manuscript/sections/weighted.tex#L76
+P03	2.3	theorem	thm:inverse	https://github.com/WKJye/random-tree-balance-limits/blob/6e1813661b0975e46d9e99de1f2785442e1f3edc/manuscript/sections/weighted.tex#L123
+P03	2.4	corollary	cor:dominant	https://github.com/WKJye/random-tree-balance-limits/blob/6e1813661b0975e46d9e99de1f2785442e1f3edc/manuscript/sections/weighted.tex#L163
+P03	3	section	The reciprocal-area law and the equal-weight Jensen gap	https://github.com/WKJye/random-tree-balance-limits/blob/6e1813661b0975e46d9e99de1f2785442e1f3edc/manuscript/sections/equal.tex#L1
+P03	3.1	proposition	prop:airy	https://github.com/WKJye/random-tree-balance-limits/blob/6e1813661b0975e46d9e99de1f2785442e1f3edc/manuscript/sections/equal.tex#L8
+P03	3.2	theorem	thm:rank	https://github.com/WKJye/random-tree-balance-limits/blob/6e1813661b0975e46d9e99de1f2785442e1f3edc/manuscript/sections/equal.tex#L76
+P03	4	section	Yule trees and the transfer of QuickSort fluctuations	https://github.com/WKJye/random-tree-balance-limits/blob/6e1813661b0975e46d9e99de1f2785442e1f3edc/manuscript/sections/yule.tex#L1
+P03	4.1	theorem	thm:yule	https://github.com/WKJye/random-tree-balance-limits/blob/6e1813661b0975e46d9e99de1f2785442e1f3edc/manuscript/sections/yule.tex#L7
+P03	5	section	Exact finite distributions	https://github.com/WKJye/random-tree-balance-limits/blob/6e1813661b0975e46d9e99de1f2785442e1f3edc/manuscript/sections/finite.tex#L1
+P03	6	section	Reproducibility and scope	https://github.com/WKJye/random-tree-balance-limits/blob/6e1813661b0975e46d9e99de1f2785442e1f3edc/manuscript/main.tex#L93
+P04	1	section	The joint problem	https://github.com/WKJye/tree-shape-abundance-coupling/blob/eab158e9c537b6f691318102dff8681b7f7f49dc/manuscript/main.tex#L33
+P04	2	section	All attainable entropy and depth laws	https://github.com/WKJye/tree-shape-abundance-coupling/blob/eab158e9c537b6f691318102dff8681b7f7f49dc/manuscript/sections/attainability.tex#L1
+P04	2.1	theorem	th:pda	https://github.com/WKJye/tree-shape-abundance-coupling/blob/eab158e9c537b6f691318102dff8681b7f7f49dc/manuscript/sections/attainability.tex#L18
+P04	3	section	The root scale of a uniform tree	https://github.com/WKJye/tree-shape-abundance-coupling/blob/eab158e9c537b6f691318102dff8681b7f7f49dc/manuscript/sections/root.tex#L1
+P04	3.1	lemma	lem:root	https://github.com/WKJye/tree-shape-abundance-coupling/blob/eab158e9c537b6f691318102dff8681b7f7f49dc/manuscript/sections/root.tex#L8
+P04	3.2	theorem	Growth exponents	https://github.com/WKJye/tree-shape-abundance-coupling/blob/eab158e9c537b6f691318102dff8681b7f7f49dc/manuscript/sections/root.tex#L58
+P04	3.3	theorem	th:cap	https://github.com/WKJye/tree-shape-abundance-coupling/blob/eab158e9c537b6f691318102dff8681b7f7f49dc/manuscript/sections/root.tex#L94
+P04	3.4	theorem	Sparse candidate crossover	https://github.com/WKJye/tree-shape-abundance-coupling/blob/eab158e9c537b6f691318102dff8681b7f7f49dc/manuscript/sections/root.tex#L192
+P04	4	section	The Yule entropy envelope and its two critical tilts	https://github.com/WKJye/tree-shape-abundance-coupling/blob/eab158e9c537b6f691318102dff8681b7f7f49dc/manuscript/sections/yule.tex#L1
+P04	4.1	proposition	Gibbs laws away from and at the critical points	https://github.com/WKJye/tree-shape-abundance-coupling/blob/eab158e9c537b6f691318102dff8681b7f7f49dc/manuscript/sections/yule.tex#L13
+P04	4.2	theorem	th:yule-law	https://github.com/WKJye/tree-shape-abundance-coupling/blob/eab158e9c537b6f691318102dff8681b7f7f49dc/manuscript/sections/yule.tex#L66
+P04	4.3	theorem	th:critical	https://github.com/WKJye/tree-shape-abundance-coupling/blob/eab158e9c537b6f691318102dff8681b7f7f49dc/manuscript/sections/yule.tex#L122
+P04	5	section	Depth tilts on a uniform tree	https://github.com/WKJye/tree-shape-abundance-coupling/blob/eab158e9c537b6f691318102dff8681b7f7f49dc/manuscript/sections/top.tex#L1
+P04	5.1	proposition	Tilts at the continuum scale	https://github.com/WKJye/tree-shape-abundance-coupling/blob/eab158e9c537b6f691318102dff8681b7f7f49dc/manuscript/sections/top.tex#L6
+P04	5.2	theorem	th:top	https://github.com/WKJye/tree-shape-abundance-coupling/blob/eab158e9c537b6f691318102dff8681b7f7f49dc/manuscript/sections/top.tex#L57
+P04	6	section	Two mechanisms for assigning abundance	https://github.com/WKJye/tree-shape-abundance-coupling/blob/eab158e9c537b6f691318102dff8681b7f7f49dc/manuscript/sections/inheritance.tex#L1
+P04	6.1	theorem	Branch inheritance	https://github.com/WKJye/tree-shape-abundance-coupling/blob/eab158e9c537b6f691318102dff8681b7f7f49dc/manuscript/sections/inheritance.tex#L9
+P04	6.2	proposition		https://github.com/WKJye/tree-shape-abundance-coupling/blob/eab158e9c537b6f691318102dff8681b7f7f49dc/manuscript/sections/inheritance.tex#L58
+P04	7	section	Scope and reproducibility	https://github.com/WKJye/tree-shape-abundance-coupling/blob/eab158e9c537b6f691318102dff8681b7f7f49dc/manuscript/main.tex#L72
+P05	1	section	Population, tree and scores	https://github.com/WKJye/clone-tree-evolution-limits/blob/7c190152c5d5c29af2567e82ceff0ef0abc7559a/manuscript/main.tex#L24
+P05	2	section	Neutral birth and fixed marking	https://github.com/WKJye/clone-tree-evolution-limits/blob/7c190152c5d5c29af2567e82ceff0ef0abc7559a/manuscript/sections/pure.tex#L1
+P05	2.1	theorem	th:pure	https://github.com/WKJye/clone-tree-evolution-limits/blob/7c190152c5d5c29af2567e82ceff0ef0abc7559a/manuscript/sections/pure.tex#L3
+P05	2.2	proposition		https://github.com/WKJye/clone-tree-evolution-limits/blob/7c190152c5d5c29af2567e82ceff0ef0abc7559a/manuscript/sections/pure.tex#L19
+P05	3	section	Fixed rates with positive deaths	https://github.com/WKJye/clone-tree-evolution-limits/blob/7c190152c5d5c29af2567e82ceff0ef0abc7559a/manuscript/sections/multitype.tex#L1
+P05	3.1	theorem	th:fixed	https://github.com/WKJye/clone-tree-evolution-limits/blob/7c190152c5d5c29af2567e82ceff0ef0abc7559a/manuscript/sections/multitype.tex#L3
+P05	3.2	corollary		https://github.com/WKJye/clone-tree-evolution-limits/blob/7c190152c5d5c29af2567e82ceff0ef0abc7559a/manuscript/sections/multitype.tex#L36
+P05	4	section	Rare marking and total variation	https://github.com/WKJye/clone-tree-evolution-limits/blob/7c190152c5d5c29af2567e82ceff0ef0abc7559a/manuscript/sections/rare.tex#L1
+P05	4.1	theorem	th:rare	https://github.com/WKJye/clone-tree-evolution-limits/blob/7c190152c5d5c29af2567e82ceff0ef0abc7559a/manuscript/sections/rare.tex#L7
+P05	4.2	proposition	th:yule	https://github.com/WKJye/clone-tree-evolution-limits/blob/7c190152c5d5c29af2567e82ceff0ef0abc7559a/manuscript/sections/rare.tex#L26
+P05	5	section	Two-point branching scores	https://github.com/WKJye/clone-tree-evolution-limits/blob/7c190152c5d5c29af2567e82ceff0ef0abc7559a/manuscript/sections/boundary.tex#L1
+P05	5.1	theorem		https://github.com/WKJye/clone-tree-evolution-limits/blob/7c190152c5d5c29af2567e82ceff0ef0abc7559a/manuscript/sections/boundary.tex#L4
+P05	5.2	theorem		https://github.com/WKJye/clone-tree-evolution-limits/blob/7c190152c5d5c29af2567e82ceff0ef0abc7559a/manuscript/sections/boundary.tex#L22
+P05	6	section	Finite computation and two-lineage examples	https://github.com/WKJye/clone-tree-evolution-limits/blob/7c190152c5d5c29af2567e82ceff0ef0abc7559a/manuscript/sections/end.tex#L1
+P06	1	section	Experiments and sampling conventions	https://github.com/WKJye/clone-tree-observation-laws/blob/dc9c0bd31d7932158989a1dcf2d95631efc3753a/manuscript/main.tex#L35
+P06	2	section	What a successful history identifies	https://github.com/WKJye/clone-tree-observation-laws/blob/dc9c0bd31d7932158989a1dcf2d95631efc3753a/manuscript/sections/history.tex#L1
+P06	2.1	theorem	th:history	https://github.com/WKJye/clone-tree-observation-laws/blob/dc9c0bd31d7932158989a1dcf2d95631efc3753a/manuscript/sections/history.tex#L8
+P06	2.2	proposition	th:first	https://github.com/WKJye/clone-tree-observation-laws/blob/dc9c0bd31d7932158989a1dcf2d95631efc3753a/manuscript/sections/history.tex#L75
+P06	3	section	Complete scalar laws at three cells	https://github.com/WKJye/clone-tree-observation-laws/blob/dc9c0bd31d7932158989a1dcf2d95631efc3753a/manuscript/sections/scalar.tex#L1
+P06	3.1	theorem	th:scalar	https://github.com/WKJye/clone-tree-observation-laws/blob/dc9c0bd31d7932158989a1dcf2d95631efc3753a/manuscript/sections/scalar.tex#L13
+P06	4	section	Detection with unknown mutation probability	https://github.com/WKJye/clone-tree-observation-laws/blob/dc9c0bd31d7932158989a1dcf2d95631efc3753a/manuscript/sections/scalar.tex#L73
+P06	4.1	theorem	th:fork	https://github.com/WKJye/clone-tree-observation-laws/blob/dc9c0bd31d7932158989a1dcf2d95631efc3753a/manuscript/sections/scalar.tex#L97
+P06	5	section	Information under prescribed observation rules	https://github.com/WKJye/clone-tree-observation-laws/blob/dc9c0bd31d7932158989a1dcf2d95631efc3753a/manuscript/sections/information.tex#L1
+P06	5.1	theorem	th:info	https://github.com/WKJye/clone-tree-observation-laws/blob/dc9c0bd31d7932158989a1dcf2d95631efc3753a/manuscript/sections/information.tex#L44
+P06	6	section	Ancestry of a uniform cell sample	https://github.com/WKJye/clone-tree-observation-laws/blob/dc9c0bd31d7932158989a1dcf2d95631efc3753a/manuscript/sections/sampling.tex#L1
+P06	6.1	theorem	th:projection	https://github.com/WKJye/clone-tree-observation-laws/blob/dc9c0bd31d7932158989a1dcf2d95631efc3753a/manuscript/sections/sampling.tex#L17
+P06	6.2	theorem	th:res	https://github.com/WKJye/clone-tree-observation-laws/blob/dc9c0bd31d7932158989a1dcf2d95631efc3753a/manuscript/sections/sampling.tex#L95
+P06	7	section	Scope and reproducibility	https://github.com/WKJye/clone-tree-observation-laws/blob/dc9c0bd31d7932158989a1dcf2d95631efc3753a/manuscript/main.tex#L93
+P07	1	section	Introduction	https://github.com/WKJye/tree-balance-pruning-robustness/blob/e7c3e678d48a79a07fa23015eda3436f6362ab4a/manuscript/main.tex#L27
+P07	2	section	Entropy on a fixed and a pruned skeleton	https://github.com/WKJye/tree-balance-pruning-robustness/blob/e7c3e678d48a79a07fa23015eda3436f6362ab4a/manuscript/sections/entropy.tex#L1
+P07	2.1	proposition	prop:fixed	https://github.com/WKJye/tree-balance-pruning-robustness/blob/e7c3e678d48a79a07fa23015eda3436f6362ab4a/manuscript/sections/entropy.tex#L9
+P07	2.2	theorem	thm:modulus	https://github.com/WKJye/tree-balance-pruning-robustness/blob/e7c3e678d48a79a07fa23015eda3436f6362ab4a/manuscript/sections/entropy.tex#L27
+P07	2.3	theorem	thm:jump	https://github.com/WKJye/tree-balance-pruning-robustness/blob/e7c3e678d48a79a07fa23015eda3436f6362ab4a/manuscript/sections/entropy.tex#L48
+P07	2.4	theorem	thm:risk	https://github.com/WKJye/tree-balance-pruning-robustness/blob/e7c3e678d48a79a07fa23015eda3436f6362ab4a/manuscript/sections/entropy.tex#L66
+P07	3	section	The branch-length index of Noble and Verity	https://github.com/WKJye/tree-balance-pruning-robustness/blob/e7c3e678d48a79a07fa23015eda3436f6362ab4a/manuscript/sections/lengths.tex#L1
+P07	3.1	theorem	thm:nv	https://github.com/WKJye/tree-balance-pruning-robustness/blob/e7c3e678d48a79a07fa23015eda3436f6362ab4a/manuscript/sections/lengths.tex#L9
+P07	4	section	Pairwise branch balance	https://github.com/WKJye/tree-balance-pruning-robustness/blob/e7c3e678d48a79a07fa23015eda3436f6362ab4a/manuscript/sections/kernel.tex#L1
+P07	4.1	theorem	thm:kernel	https://github.com/WKJye/tree-balance-pruning-robustness/blob/e7c3e678d48a79a07fa23015eda3436f6362ab4a/manuscript/sections/kernel.tex#L15
+P07	4.2	theorem	thm:lip	https://github.com/WKJye/tree-balance-pruning-robustness/blob/e7c3e678d48a79a07fa23015eda3436f6362ab4a/manuscript/sections/kernel.tex#L25
+P07	5	section	Sharp envelopes for a missing terminal vertex	https://github.com/WKJye/tree-balance-pruning-robustness/blob/e7c3e678d48a79a07fa23015eda3436f6362ab4a/manuscript/sections/envelopes.tex#L1
+P07	5.1	theorem	thm:one	https://github.com/WKJye/tree-balance-pruning-robustness/blob/e7c3e678d48a79a07fa23015eda3436f6362ab4a/manuscript/sections/envelopes.tex#L4
+P07	6	section	Arbitrarily many hidden vertices	https://github.com/WKJye/tree-balance-pruning-robustness/blob/e7c3e678d48a79a07fa23015eda3436f6362ab4a/manuscript/sections/envelopes.tex#L31
+P07	6.1	theorem	thm:many	https://github.com/WKJye/tree-balance-pruning-robustness/blob/e7c3e678d48a79a07fa23015eda3436f6362ab4a/manuscript/sections/envelopes.tex#L34
+P07	6.2	proposition	prop:stop	https://github.com/WKJye/tree-balance-pruning-robustness/blob/e7c3e678d48a79a07fa23015eda3436f6362ab4a/manuscript/sections/envelopes.tex#L50
+P07	7	section	Sampling, observations and identifiability	https://github.com/WKJye/tree-balance-pruning-robustness/blob/e7c3e678d48a79a07fa23015eda3436f6362ab4a/manuscript/sections/sampling.tex#L1
+P07	7.1	proposition	prop:biased	https://github.com/WKJye/tree-balance-pruning-robustness/blob/e7c3e678d48a79a07fa23015eda3436f6362ab4a/manuscript/sections/sampling.tex#L7
+P07	8	section	Computational and formal verification	https://github.com/WKJye/tree-balance-pruning-robustness/blob/e7c3e678d48a79a07fa23015eda3436f6362ab4a/manuscript/main.tex#L37
+P08	1	section	Introduction	https://github.com/WKJye/tree-balance-inference/blob/b463d6ceb12cdacedc2a36a82e626b29f5e22144/manuscript/main.tex#L29
+P08	2	section	Topology and abundance under conditional null laws	https://github.com/WKJye/tree-balance-inference/blob/b463d6ceb12cdacedc2a36a82e626b29f5e22144/manuscript/sections/placement.tex#L1
+P08	2.1	theorem	Exact stratified placement law	https://github.com/WKJye/tree-balance-inference/blob/b463d6ceb12cdacedc2a36a82e626b29f5e22144/manuscript/sections/placement.tex#L25
+P08	2.2	proposition	Two adjacent depths already give counting hardness	https://github.com/WKJye/tree-balance-inference/blob/b463d6ceb12cdacedc2a36a82e626b29f5e22144/manuscript/sections/placement.tex#L62
+P08	3	section	Joint projection of incomplete observations	https://github.com/WKJye/tree-balance-inference/blob/b463d6ceb12cdacedc2a36a82e626b29f5e22144/manuscript/sections/projection.tex#L1
+P08	3.1	theorem	prj	https://github.com/WKJye/tree-balance-inference/blob/b463d6ceb12cdacedc2a36a82e626b29f5e22144/manuscript/sections/projection.tex#L25
+P08	3.2	proposition	Finite and unrestricted completions	https://github.com/WKJye/tree-balance-inference/blob/b463d6ceb12cdacedc2a36a82e626b29f5e22144/manuscript/sections/projection.tex#L61
+P08	4	section	Propagation to a finite cohort	https://github.com/WKJye/tree-balance-inference/blob/b463d6ceb12cdacedc2a36a82e626b29f5e22144/manuscript/sections/cohort.tex#L1
+P08	4.1	proposition	ranks	https://github.com/WKJye/tree-balance-inference/blob/b463d6ceb12cdacedc2a36a82e626b29f5e22144/manuscript/sections/cohort.tex#L18
+P08	4.2	theorem	cox	https://github.com/WKJye/tree-balance-inference/blob/b463d6ceb12cdacedc2a36a82e626b29f5e22144/manuscript/sections/cohort.tex#L51
+P08	5	section	Finite sampling and the choice of a score null hypothesis	https://github.com/WKJye/tree-balance-inference/blob/b463d6ceb12cdacedc2a36a82e626b29f5e22144/manuscript/sections/assay.tex#L1
+P08	5.1	proposition	Regular and stationary points	https://github.com/WKJye/tree-balance-inference/blob/b463d6ceb12cdacedc2a36a82e626b29f5e22144/manuscript/sections/assay.tex#L10
+P08	5.2	theorem	affine	https://github.com/WKJye/tree-balance-inference/blob/b463d6ceb12cdacedc2a36a82e626b29f5e22144/manuscript/sections/assay.tex#L55
+P08	5.3	proposition	Sharp root-abundance test	https://github.com/WKJye/tree-balance-inference/blob/b463d6ceb12cdacedc2a36a82e626b29f5e22144/manuscript/sections/assay.tex#L113
+P08	6	section	Scope and reproducibility	https://github.com/WKJye/tree-balance-inference/blob/b463d6ceb12cdacedc2a36a82e626b29f5e22144/manuscript/main.tex#L62

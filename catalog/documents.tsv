@@ -1,0 +1,126 @@
+source_path	sha256	locators	destinations	evidence_kinds
+01-11证明原创性核查.md	25e84eb30b583867f669e7edb21e8834022bd79bdd62e04bbdf0b34606bbf4a7	31		synthesis, cross-paper register, or historical synopsis
+E01/README.md	f7ce357af04bc665a092133c203bea9b26468681e42eb17b80f2c2ae80b68814	26	P01 | P01 supplement	source topic mapped to manuscript passage | supplement route
+E01/任意正叶权的全局扫帚定理.md	8e025b4f3eef6ee2c4798f062af7b417590d64fd256259e68ebee136760f22ec	13	P01 | P01 supplement	source topic mapped to manuscript passage | supplement route
+E01/单大权极限.md	7149f0a2189f94eb582b9ac12da01fce4d7131edefc96e4966b018b1722653af	14	P01 | P01 supplement	source topic mapped to manuscript passage | supplement route
+E01/算法与复杂度.md	973aebb39b83dc61e1da2446e8e65f2fb7f9c0b9f653007fdca4e980dcb4461a	13	P01 supplement	supplement route
+E02/README.md	345852dd846d7167636a4c82b689e07e6959019cf6799cb2b07c73d67838b103	18	P02 | P02 addendum	index addendum | source open-question register | source topic mapped to manuscript passage
+E02/优势祖先克隆.md	e021d5bf9ef94822b1d3baed3c9798d3c5d1aa18c2e45b09accb471268410676	16	P02 | P02 addendum	index addendum | source topic mapped to manuscript passage
+E02/最小值的计算困难性.md	3bcae13254d8ebdf35debfd5683e959be9b32fd33ae6068877ded10ff020ad9f	10	P02	source topic mapped to manuscript passage
+E02/满分判定的强NP完全性.md	d01f945c24b8e63e59f7cd4268b26160bd8b73b822041931e8ade460d0185ed4	18	P02	source topic mapped to manuscript passage
+E02/精确算法与谱系细化.md	26e96e5f1d3c4f1e855f934ee6c10fa350cda5c0499156c52cc9b635b13c0a94	23	P02 | P02 addendum	index addendum | source topic mapped to manuscript passage
+E03/README.md	96fbe834c74a114136a208275310168b4eda66a9a1fce83af830683f5730ad70	17	P02	source topic mapped to manuscript passage
+E03/何时上下界相同.md	efca35a9b53046fb4305f8ad03e21b7e85afa96dcf170e74bdf0539fec446cea	7	P02	source topic mapped to manuscript passage
+E03/复杂性边界.md	2774d94025f6468718b0e7a20b1d8349fb2d78e4294111ec461b080740b55724	14	P02	source topic mapped to manuscript passage
+E03/局部解析算法.md	f4f1cbaea7ae8ac82bc3defad4fc49762e846ba6166f5a4ce6801ca03f315e1c	18	P02	source topic mapped to manuscript passage
+E03/未知叶的位置.md	805d3d298631b5b91fed9dee7d293e3cb2d249174fee303767f94e76bf366827	9	P02	source topic mapped to manuscript passage
+E03/部分拓扑观测.md	a9047a889c4a2b33e1d17500b86794b9613d883ca28f5ed717d7231e30765869	23	P02	source topic mapped to manuscript passage
+E04/README.md	66c84bcce17c2d5bee4b198f8133a1d5de268f6c89bb74fb0ece7aa25ff04048	13	P08	source topic mapped to manuscript passage
+E04/丰度摆放检验.md	1cebce5a509fe2ccb5b8f0ffeea1d5b90f358c690d6763d40b5552ffc5d204d1	25	P08	byte-identical public note or figure
+E04/分解与条件检验.md	59991572ed4e5506e3a65495fd0bc5a2770d8bdac74dcb288ecc1e34dcccfebc	8	P08	byte-identical public note or figure
+E04/拓扑条件零分布.md	cb76a85b5a1dc2c2c64ab5dc6ecde4b9ea377cb2ed7372300eadc98bcd398340	16	P08	byte-identical public note or figure
+E04/检验效能.md	5cfac96b432cdf591e97f8b7921451c73e9abf5a039d9cbb36e7727c09ac10e1	25	P08	byte-identical public note or figure
+E04/重建不确定性与稳健判断.md	7d591013bed517893c370840461ae1c3ea6592793fa9469cb6cac05b326d7879	13	P08	byte-identical public note or figure
+E05-1/PDA单叶丰度受限时的最大平衡度.md	31777c553ac9b4e73b7cd625493a39a8f5a602b314593d342341f75e2a83f485	6	P04	byte-identical public note or figure
+E05-1/PDA叶生长测度的文献推论.md	2b9d32fad718a0bd8e5b29380f7e7b02f2c33a20325399cebb9a10420daea55b	11	P04	byte-identical public note or figure
+E05-1/PDA固定深叶倍率的极限分布.md	52845803b59983ce5b5384be81c9107a878078597bdf2b45af6f33b756579bbe	7	P04	byte-identical public note or figure
+E05-1/PDA树的深度加权.md	06433ffab7536eecddff4b193aa05eaf07b5fad32151b3eeb924cf69418908bb	18	P04	byte-identical public note or figure
+E05-1/PDA树高与最深叶数的渐近独立性.md	c0b2be07faf793a646741886fd1f6f4c831ea03a1e66447b2aeb846b825fb685	4	P04	byte-identical public note or figure
+E05-1/PDA浅叶最优值的极限分布.md	e3c253ee8dd38aeecdac865451a8911b56b3fba35c170544c2a439f718a10ec7	7	P04	byte-identical public note or figure
+E05-1/PDA的熵与深度增长指数.md	0ff9669794525147699a97c51f7faf71a7322ed9c37696abb12f7a309ec72fd3	12	P04	byte-identical public note or figure
+E05-1/PDA联合极限的可实现范围.md	19795e4c228c10bc2820543ae229e45ecbd9f259ee6e097acb77b6f04dee7360	19	P04	byte-identical public note or figure
+E05-1/README.md	25f44132b27a84bb83fd074afa9ae951abe83a019d81a8dc08c43faf4641bb3e	26	P04	source open-question register | source topic mapped to manuscript passage
+E05-1/Yule临界深度倍率的平衡度.md	7fbb75740c3990d921ed5315e322b988c8928bea90762554e70a0c2aa03c1bab	16	P04	byte-identical public note or figure
+E05-1/Yule树的深度加权.md	d2360f984f62ee45ae84897c5a69443f1b89dadcbd0fd409fbdc5807e7d2c6e8	20	P04	byte-identical public note or figure
+E05-1/候选叶增长时的最浅优势叶.md	381e383d29a58c9cbb6ff17679b6393bcb888c4cbef84aa33ff89edd25a442de	12	P04	byte-identical public note or figure
+E05-1/按深度选择的优势叶.md	538fb72de9ebace32f5db3978d17c56a84d9b3f983f5cacaf4b034f3354ad713	14	P04	byte-identical public note or figure
+E05-1/随机丰度与叶深的可行域.pdf	8723057a25f10fdacb9dca88e27247db1bbec21f28e0ed4e662a7c36d8b921bc	1	P04	public rendering of the same scientific figure
+E05-1/随机分叉继承丰度.md	48be57958a19bb9627a38b8d653cdad37d7d28fa6ccbc0e74d84e80db1676f11	6	P04	byte-identical public note or figure
+E05/README.md	557145cdd94bdceceb601954a4580a45a1bf88e0caee2af604a87ac41d58fb3a	16	P03 | P03 addendum	index addendum | source topic mapped to manuscript passage
+E05/Yule树的二阶分布.md	857172025288cae2f169022190f216d55512ac149bfbac5b718206f3b5e8def5	7	P03 | P03 addendum	index addendum | source topic mapped to manuscript passage
+E05/均匀树的倒数Airy极限.md	bd773a2de30f37ecc9adb304c804864111ecb70d10a493540fe9567ba8b20104	11	P03	source topic mapped to manuscript passage
+E05/异质叶权的极限与逆矩.md	4ffea8e0d7aec4a12d83125d24fd83d4a1a4b575e5ab818d604525f21ea26a70	16	P03	source topic mapped to manuscript passage
+E05/有限树的精确分布.md	02a00ccb584bc7cccd40c70edea32c56eeb375648e7f5057327203e68804e360	18	P03 | P03 addendum	index addendum | source topic mapped to manuscript passage
+E05/百叶树平衡度分布.pdf	fe059e3db5c8ac659b250a9911d4b3b551c6c6f71c4cd6ab4a7572565740aedb	1	P03	public rendering of the same scientific figure
+E06-07/README.md	f1bcea80a858d76559fb9be255f27bdc9bc8a828cd75677b6bc5828d2961831a	17	P05 | P06 supplement	source topic mapped to manuscript passage | supplement route
+E06-07/五种机制的时间轨迹.pdf	4ec254892d6335bba1bb2fa202b6d895bf8b5e5d4960ff45868fcd272d5c3d2e	1	E0607	public rendering of the same scientific figure
+E06-07/共存与谱系更替.md	905e783f26b3c093cc7d050eafcbe923a786ac4d311a784846378fddff9cdc10	7	P05 | P05 addendum | P06 supplement	index addendum | source topic mapped to manuscript passage | supplement route
+E06-07/固定突变概率的中性极限.md	1eea14cba4a19d442676bdf36621bfac7c3f0cd7609f84c45b03e178bed84975	11	P05	source topic mapped to manuscript passage
+E06-07/指标的额外信息.md	26ffd352d3ac67d8cd9c97942b61f81fd6567a2632f3a55d9785730fe6422d8a	9	P06 supplement	supplement route
+E06-07/文献与已有结论.md	193c96773471201a60b3305346e0237a633a8422ad6863424b4a338303f22445	20	P06 supplement	supplement route
+E06-07/模型与分布.md	25609b2ac4e7fdd2d3af17e667d67817a21187680ba3d3614e0b6592b49cfc12	37	P06 supplement	supplement route
+E06-07/罕见突变的首达分布.md	58b1c7271583441731b08d3000e1026ea70ecacd425a2c1b0bb8d7437aa9b31f	12	P05	source topic mapped to manuscript passage
+E06-1/README.md	198cb29e5126c21b8e4faea683cd10f6669dcdaac929a79877a9a4bb753bc188	11	P05	source topic mapped to manuscript passage
+E06-1/固定突变率与正死亡的多型极限.md	dce53c16b6646a8f0e9c2e9243629979ac3bc90d59c8b1b9675998d7c52e0511	10	P05	source topic mapped to manuscript passage
+E06-1/有限递推与极限常数的计算.md	f195958895c46bd3c84e46ca1e667428ef38a37e5693dd5943d675905c3664c9	21	P05	source topic mapped to manuscript passage
+E06-1/罕见突变与异质存活分支.md	ad56d1cdbf0cc2fa85fe55962600348a4e035c6290bed0a215fc5e0782326b0d	15	P05	source topic mapped to manuscript passage
+E06-6/README.md	5a03140eb8f6446dc6be6fe56cd9053f74f87d3c8e95afecf82d0afa8640d051	25	P05 | P05/P06 addendum	index addendum | source topic mapped to manuscript passage
+E06-7/README.md	093244e7cac9cac106ba3f924be5712cfcb081b0759e7cf2839fdb8fca455a73	31	P06	source topic mapped to manuscript passage
+E06-7/三细胞平衡度的等价类.md	279b307dc270566e967e2a1a3b93b88be499317f05eb8e5b1c41149b3a9cf8d4	13	P06	source topic mapped to manuscript passage
+E06-8/README.md	4b439975c91f2ffe0b95d1e7c89475707a8834643153a3466360af4c2d6de9f1	18	P06	source topic mapped to manuscript passage
+E06-9/README.md	744701c3789be6295a76ef951a6fc17aac5eeea684edfc9f11302b5825712bd7	23	P06	source topic mapped to manuscript passage
+E06-9/任意采样数的递推.md	8a1881988285387a54a5ce66135223619ccb314d4c2bf6b7b6adb29d7cc3917c	14	P06	source topic mapped to manuscript passage
+E06-9/成对分布的无截断解.md	225c8e0672f303767660b618ddc49f34fbcca1c95ff111d91ff106fc3608f3aa	6	P06	source topic mapped to manuscript passage
+E06/README.md	bd18601098864124648a66e4e696f8e2091472c524de3a9e88af812b12a3055a	20	P05 | P06	source topic mapped to manuscript passage
+E06/固定突变率下的平衡度.md	c3e2dfc381af12e669197cd3479cc9b21601386858fedb00de9b014bb409d22d	8	P05	source topic mapped to manuscript passage
+E06/罕见突变下的极限分布.md	3eaaaba947c580350c06eced4da9f338a131ec0f9f0ac75b97a1dcc963b6c260	11	P05	source topic mapped to manuscript passage
+E06/观测零分布与检测极限.md	704aa3bf69635f294676730dc4308979e7c107a4aba75f359d54ab3ae718dfbf	12	P06	source topic mapped to manuscript passage
+E07-1/README.md	f838945746f82b1a7f1777453e41f0f3378075a5ac2a95ba87d1f24474d6320f	21	P07 | P07 addendum	index addendum | source topic mapped to manuscript passage
+E07-2/README.md	f9d99e20d8f2bf90dbddf05a74904c729b330d8e667aeb50823238a6f2437ec5	26	P07	source topic mapped to manuscript passage
+E07-2/任意个漏检克隆的尖锐区间.md	8a586a8532f065c118c816682783d9daad2d640897a5e051d66d3a5b12cec135	21	P07	source topic mapped to manuscript passage
+E07-2/任意漏检数的排序证书.md	0c24c603afe92ea26b3a509dc60d11a35a497132da4a1ace83fc9d340b3432c4	19	P07	source topic mapped to manuscript passage
+E07-2/单个漏检克隆的尖锐误差区间.md	565841bce6589cba0d270ea8155db6f22588205d16d52443d8901ec3f44ebd08	14	P07	source topic mapped to manuscript passage
+E07-2/漏检与分叉模式辨识.md	cf80c2b601bd3499341d298b7983f32ad94f6c216cbac5f46bbf4c7d9bdf5bd1	16	P07	source topic mapped to manuscript passage
+E07-2/等丰度漏检的排序保留数.md	c83c5f13bcc9e854023643a975563b51c9f4019ec1c54ce71df6e759b4c24584	21	P07	source topic mapped to manuscript passage
+E07-3/README.md	8253531e801f52adbb794b4635c3628f200cec832df7e202714b81f9b7b1e397	27	P08	byte-identical public note or figure
+E07-4/README.md	4d100540565f0367649445d02572c4599d9849e7eaf4f6c57161293f0d2d9dca	20	P08	byte-identical public note or figure
+E07-4/从细胞计数到组间关联.md	87957bc37405cfc3f250d5d03aae5d4e5ea4f5aa306310c6cd8e7fc3cf583a9a	6	P08	byte-identical public note or figure
+E07-5/README.md	5113159f461da51107e15c28ef6365aaf3718b90017eac65cc5ec44798bb7f83	31	P08	byte-identical public note or figure
+E07/README.md	a8fbd2dc10275fad05efdaebb6ef61f34bc18f4c222bbc2e7d61e028398aa0d3	18	P07	source topic mapped to manuscript passage
+E07/从测序读数到平衡度.md	7031870789e6932298a897ffc9547bab3cd233fc86e675246352ab6e956c5dde	19	P07	source topic mapped to manuscript passage
+E07/固定拓扑的扰动界.md	be296950c40f4d3e0fd8c241af3c5261cb9c8889f8affa24f3fa5b5cfc356843	13	P07	source topic mapped to manuscript passage
+E07/子树并入母克隆.md	334a82ff16b168af4e87d12bc1a9df54234c54ef2fe0f5338e1293853155e0e2	5	P07	source topic mapped to manuscript passage
+E07/漏检与删枝.md	1c0d479300f7e009866301987ea29ac68b5ac312bae0802c8f6b67229dd955e2	20	P07	source topic mapped to manuscript passage
+E07/计数采样与统计误差.md	d72624f43b29bb324eb049f1923a9b2aee1b2279378488f84a234147458b6111	11	P07	source topic mapped to manuscript passage
+E07/阶段成果总览.md	3dabc7bb480fe65c949a198553f6f68c2186c73ce6c43979f2fa687059ee67ee	21	P07 | P08	source topic mapped to manuscript passage
+README.md	461750a7c00f84c0e794145b2156ef484794386fb669361c152a60411050cf13	16		synthesis, cross-paper register, or historical synopsis
+交替粒子链/12_高斯交替链的四点反例与最小单元.pdf	d18b723be5039de04184d2a96fb9ce9dbccfb555b90d09eceabdb556d86ac554	2		separate particle-chain research
+交替粒子链/13_距离指数势与全部正幂律势.pdf	e035634a7ad9862e66c57529e9751181afd66680d619dd92b0acc7c5fa328ac2	2		separate particle-chain research
+交替粒子链/README.md	fc7005d7f2716f37c49353d17bfc96243c9313500deafe1abee0c982531db488	5		separate particle-chain research
+交替粒子链/两粒子直接证明.md	b3a3ba7bc46f4611066b11c6d96c2b64f16b973859ea9b1f815d88016ae6ae3f	3		separate particle-chain research
+总目录.md	4831908b1bffe88ecf19acaf67c11d8bad704c05979fe684aed6e7860a0e1b1b	14		synthesis, cross-paper register, or historical synopsis
+研究整合/三元组形式化.md	32f32112f6d09edd529dfc84a9511bb818d0cbd30e8056dac3a6a6bef0a53701	9	P02	source topic mapped to manuscript passage
+研究整合/两叶有限样本方差.md	51bf9891ebd6752aea492a79f925ea0b8417b3a794b8104e933acd58df7722b2	3	P08	byte-identical public note or figure
+研究整合/书面证明与Lean对照.md	2506429f93319556972b5854bfd8c1a748120728f557760fd1473b9542b4ea88	18		synthesis, cross-paper register, or historical synopsis
+研究整合/克隆树演化.md	b3030b6d1acc13ea0b664c3f278aa6d3b2d98f873188cefe76394feb5ee7cced	22		synthesis, cross-paper register, or historical synopsis
+研究整合/待补充的问题.md	2955393fe29b495b954d653755f18421694eaa58eb6bf25488675c2b76e7c028	21		source open-question register
+研究整合/极值与重建.md	4e39f8dc4812f6758e2e185ff6ca02ed5280d9e0c2ddbc4714d1cae8f6176734	23		synthesis, cross-paper register, or historical synopsis
+研究整合/查新总表.md	7d5c9984c05c588c17a730172917593e06637dd9752708da4ff7eb6a4bec4bf9	18		synthesis, cross-paper register, or historical synopsis
+研究整合/核验.md	06efb6c0404a0650ef36e321c8b96a63a233e55b225cca771d715f2fa717f580	17		synthesis, cross-paper register, or historical synopsis
+研究整合/满分归约.md	9d49c0252f2fe2a224cbdf65fab6996c521168c288cf61e90e75fb99e82311ef	11	P02	source topic mapped to manuscript passage
+研究整合/统计推断.md	81f72bb64956d99b1f5c4411b06d40012c4ccd14e4559e0e4721702e3adbdbad	22		synthesis, cross-paper register, or historical synopsis
+研究整合/缺叶插入与计数.md	e31ad165d8273462c07d5f9e26dae9db5fccf478a234ac6b4a0661144dd96224	7	P02	source topic mapped to manuscript passage
+研究整合/观测与漏检证明台账.md	10d39743ead22fa5ebdcc7dbced273e2ab9056d168c84a6af04f2d98815f3385	35		synthesis, cross-paper register, or historical synopsis
+研究整合/队列Cox拟合.md	e602acf123418594bd6888facb7886ec503c53eb7f13e04314f2b4563a010aa1	13	P08	byte-identical public note or figure
+研究整合/随机树.md	f828c2f0f6955105dd234cccf269c5726ca537709259730c2fc462ee49523aec	63		synthesis, cross-paper register, or historical synopsis
+计算证书/相图/independent/先前的尾段上界.md	3433978107b9fc11d6fe326a0ea703404f2e5e4fdd4494822898f6f194341bd3	21	P01	source topic mapped to manuscript passage
+证明/01_等权树的全局扫帚结构.pdf	f064ae838c2b84f7343780e511ee83be24798d96649fc3a950509eb5182ca122	3	P01	public formal proof of indicated step
+证明/02_等权最优头.md	b033f68ae04b40b0df435a0adf4e1dd218e8afbaaeee2774f4defffb42605d9a	5	P01	source topic mapped to manuscript passage
+证明/03_逆矩与Airy极限.md	901e566ac7211bd70ec4f23910752047dd617761387556bcb86261e860759a63	5	P03	source topic mapped to manuscript passage
+证明/04_随机树最大近似误差.md	f2c8f7407496f3c99584e0a213cf4cd46ed93bbfc70d3a2e19e4d24f598a43ec	10	P03	source topic mapped to manuscript passage
+证明/05_不等叶权的排列与星形排除.md	eaf61c013ee16f93bb7c250f8a8f1fd17db39279d0765c180b9afcd0e78cd175	5	P01	source topic mapped to manuscript passage
+证明/06_单重叶全局结构.md	63ed16a65a1e68e110988185932763d890962a15605a600c6e77acab7b4c84f8	9	P01	source topic mapped to manuscript passage
+证明/07_头长单调与单向交叉.md	45d882f423eae5d6ae3f82cdcba7fb482ea8a8a42428b2416fc01734cb552a77	10	P01	source topic mapped to manuscript passage
+证明/08_跳跃与25叶分界.md	61788ba14f850acf1695dd0fbaf5c1be95b11d4d7a5281e730f308e7e29e0031	12	P01	source topic mapped to manuscript passage
+证明/09_有限叶数的临界权重.md	6c14c08f7b14b5a65cd94e4bba239ad35541cbba71b7f3cf9051e5ba2335639f	11	P01	public formal proof of indicated step | source topic mapped to manuscript passage
+证明/10_首次阈值渐近与柄长.md	37776184603cf1581b44a30aa7d6cb1324b19e48cf74f98a78fb96929c5852d4	14	P01	source topic mapped to manuscript passage
+证明/11_末次阈值与跳幅渐近.md	8c00a8209e4065c8c0d0ca2020532ee3d97a1fbfd773c2ebc9863f11a119d19a	12	P01	source topic mapped to manuscript passage
+证明/附表_有限叶数相图.md	1b9b292b1bfc5041c439d465c4e4c3d00aa6c28a36e47fc938df40635f306e82	20	P01	source topic mapped to manuscript passage
+阅读指南.md	2abdb0692c24444e46d5324b4473add7eb9488158521bd3e773a9812d7e63c21	11		synthesis, cross-paper register, or historical synopsis
+阶段稿与早期复核包/24与25叶的末次换形.pdf	398f992a5df19cf77dc887ee203ea014a2b0fafb93d5f76101ffd6a6b7e4857b	1	P01	historical version; public rendering of the same scientific figure
+阶段稿与早期复核包/单重叶全局扫帚定理与换形阈值.md	12f8e3805b577343a729bc97af5e742e135439b5b89258ac15c2c6c259ac59ca	40	P01	historical version; source topic mapped to manuscript passage
+阶段稿与早期复核包/单重叶扫帚头长的单调性证明.md	b85479dbc25b8fc19a6aa73bef37e669136181044069b10ec51b8fb282e26dd1	9	P01	historical version; source topic mapped to manuscript passage
+阶段稿与早期复核包/单重叶扫帚的跳跃定理.md	1c30dde2db030405f7eeec08a54426de42d864742378c3e310aba5dec1e0a5c1	11	P01	historical version; source topic mapped to manuscript passage
+阶段稿与早期复核包/扫帚树猜想的证明.pdf	f064ae838c2b84f7343780e511ee83be24798d96649fc3a950509eb5182ca122	3	P01	historical version; source topic mapped to manuscript passage
+阶段稿与早期复核包/树平衡指标_拓展问题与证明.md	195081652068567f6ed6f7dad5fcda2745a7e2d343df8be4ee5ce8759a6c06cc	22		historical version; synthesis, cross-paper register, or historical synopsis
+阶段稿与早期复核包/重叶改变最优树形_临界权重与证明.md	3433978107b9fc11d6fe326a0ea703404f2e5e4fdd4494822898f6f194341bd3	21	P01	historical version; source topic mapped to manuscript passage

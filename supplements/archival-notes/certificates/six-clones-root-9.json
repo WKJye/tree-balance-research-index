@@ -1,0 +1,49 @@
+{
+  "minimum": {
+    "interval": [
+      "39450951312437/71743133712384",
+      "78901902625019/143486267424768"
+    ],
+    "parents": [
+      0,
+      1,
+      1,
+      2,
+      2,
+      2
+    ],
+    "true_unique_proved": true,
+    "witness_additive_error": 0,
+    "surrogate_optimum": "17533756138877/31885837205504",
+    "penalized_residual": "0",
+    "linear_evaluations": 55
+  },
+  "maximum": {
+    "interval": [
+      "200992278979499/257285720899584",
+      "200992278979759/257285720899584"
+    ],
+    "parents": [
+      0,
+      1,
+      2,
+      2,
+      1,
+      2
+    ],
+    "true_unique_proved": true,
+    "witness_additive_error": 0,
+    "surrogate_optimum": "22332475442181/28587302322176",
+    "penalized_residual": "0",
+    "linear_evaluations": 55
+  },
+  "integer_weights": [
+    9,
+    6,
+    1,
+    2,
+    4,
+    5
+  ],
+  "bits": 40
+}

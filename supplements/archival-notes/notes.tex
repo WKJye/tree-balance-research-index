@@ -1,0 +1,46 @@
+\documentclass[11pt]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amssymb,hyperref}
+\hypersetup{hidelinks}
+\title[Finite tree and clock laws]{Finite tree laws with mixed outdegrees and with chronological branch lengths}
+\author{KJye Wang}
+\date{Archival supplement, 2 December 2026}
+\begin{document}
+\begin{abstract}
+We record two finite calculations from the source of P03 and P05--P06. A root-partition kernel determines the joint numerator and denominator of the weighted balance index on multifurcating trees. On a specified four-cell birth history with deaths allowed, the ratio of independent exponential waiting times determines the conditional power of a test based on chronological branch lengths.
+\end{abstract}
+\maketitle
+\section{A finite root-partition law (E05)}
+Let $V$ be a finite nonempty set of labelled leaves of positive weights. Internal nodes have zero weight. Write $w(C)$ for the sum over $C$ and $h(s)=s\log s$ with natural logarithms. For each $|V|\ge2$ specify a probability $\kappa_V$ on unordered partitions $\pi$ of $V$ into at least two nonempty blocks. Conditional on $\pi$, generate the subtrees independently using the same family of kernels. At a node with children of masses $s_i$ and total $s$ the normalized entropy is $[h(s)-\sum h(s_i)]/(s\log k)$, where $k$ is its outdegree. The tree index of Lemant et al.\ is the average of these entropies weighted by $s$. Thus it is the ratio $A/B$ of two additive tree functionals.
+
+Write $L_V$ for the law of $(A,B)$ and $*$ for convolution on $\mathbb R^2$. A singleton contributes the point mass at $(0,0)$. For $|V|\ge2$,
+\[
+ L_V=\sum_{\pi}\kappa_V(\pi)\,
+ \delta_{\left((h(w(V))-\sum_{C\in\pi}h(w(C)))/\log |\pi|,\,w(V)\right)}
+ *\mathop{*}_{C\in\pi} L_C .
+\]
+Indeed the root adds the indicated vector, and the remaining vectors are independent conditional on its partition. Averaging gives the formula. Since $B>0$ for a nonsingleton tree, its score law is the image under $(a,b)\mapsto a/b$.
+
+For four unit weights choose uniformly among all unordered labelled rooted trees without unary vertices. The root block sizes can be $3+1$, $2+2$, $2+1+1$, or $1+1+1+1$. The respective counts are $4\cdot4$, $3$, $6$, and $1$: there are three resolved trees and one star on three labels. A score of one requires equally massive child blocks at every internal node. The three $2+2$ trees and the four-leaf star qualify, giving $4/26=2/13$. Restricted to binary trees the uniform (PDA) probability is $3/15=1/5$. Under Yule growth, after the first two splits one of the three leaves is the unsplit root child. Choosing it on the third split gives probability $1/3$.
+\section{Perturbations on the same clone tree (E06-6, section 4)}
+Use the ordinary and conservative indices $J,J_c$ of Lemant et al.\ and the order-one node-wise balance and effective outdegree $J_+,Q$ of Noble and Verity. The conservative index multiplies the local ordinary contribution by the fraction of subtree mass strictly below the vertex. On a star with equal edge lengths and at least two positive children the node-wise balance is the normalized child entropy and $Q$ is the exponential of its unnormalized entropy. On a unary section node-wise balance is one and entropy is zero. These conventions also specify the following examples.
+
+For leaf shares $((1-\epsilon)/2,(1-\epsilon)/2,\epsilon)$ the limiting entropy is $\log2$, whereas its normalizing factor before removing the last leaf is $\log3$. Removing it changes $J,J_c,J_+$ by a quantity tending to $1-\log2/\log3$ at zero root mass. For $Q$ the limiting change is zero. With fixed root fraction $z$, the conservative jump is multiplied by $1-z$. For $k\ge2$ equally weighted children and root fraction $0\le z<1$, the four values are $(1,1-z,1,k)$.
+
+For two leaves of relative masses $p,q=1-p$ and lengths $1,L\ge1$, put $H=-p\log p-q\log q$, $e=H/\log2$ and $C=1+q(L-1)$. The two-child overlap has length one, followed by a unary interval of length $L-1$ and mass $q$. Weighting the two sections yields $J_+=(e+q(L-1))/C$ and $Q=\exp(H/C)$. The length-free scores stay fixed. For $0<p<1$ varying $L$ changes $Q$, and it changes $J_+$ if $p\ne1/2$.
+
+For the three-cell pure-birth experiment start from a founder of rate $b>0$. Mutant cells have rate $ab$ ($a>0$) and births mark independently with probability $0<u\le1$. Only two successive mutations, the second birth from the founder, make a fork. Its probability is $p_a=u^2/(1+a)$. The fork has $(J,J_c,J_+,Q)=(1,2/3,1,2)$ with unit edges. Otherwise $J=J_c=0$, $J_+=1$, and $Q$ is $0$ (singleton convention) or $1$. For $a>1$ against $a=1$, rejecting with probability $\alpha/(1-p_1)$ on nonforks, $0<\alpha\le1-p_1$, has power $\alpha(1-p_a)/(1-p_1)>\alpha$. The fork can be read from each of $J,J_c,Q$. The constant $J_+$ yields power at most $\alpha$.
+\section{A conditional clock experiment (E06-6, section 5)}
+Observe at the first attainment of four living cells. All types have positive birth and death rates. Condition on the positive-probability jump sequence $E$: the founder gives mutant birth to a cell of specified type 1, gives mutant birth again to a distinct clone, and the first daughter clone gives clonal birth. The final exclusive counts are $(1,2,1)$. Let $T_1,T_2$ be the first two holding times. Conditional on the specified jumps they are independent exponentials with rates $r_1=b_0+d_0$ and $r_2=r_1+b_1+d_1$. This follows from the independence of holding time and jump type in exponential competition. The two creation-time edge lengths are $T_1$ and $T_1+T_2$. Thus $R=T_2/T_1$ has distribution
+\[
+ G(x)=1-\mathbb E e^{-r_2xT_1}=\frac{r_2 x}{r_1+r_2 x}\quad(x\ge0).
+\]
+For $p=2/3,q=1/3$, the two length-free scores are $e,3e/4$. Scaling lengths by $T_1$ in the star formula gives $J_+=1-(1-e)/(1+qR)$ and $Q=\exp[H/(1+qR)]$. Hence $\Pr(J_+\le y\mid E)=G((y-e)/(q(1-y)))$ for $e<y<1$, with no endpoint atoms. The effective outdegree is also one-to-one in $R$.
+
+Keeping $r_1$ fixed, compare $r_2$ with attainable alternative $Ar_2$, $A>1$. The likelihood ratio $A[(r_1+r_2x)/(r_1+Ar_2x)]^2$ decreases. The most powerful conditional test of size $0<\alpha<1$ rejects for $R\le\alpha r_1/[(1-\alpha)r_2]$. Substitution into the alternative distribution gives power $A\alpha/(1-\alpha+A\alpha)$, equal to $2/21$ at $\alpha=1/20,A=2$. Only the ratio of total event rates is identified by $R$. The experiment requires independent knowledge of $E$; observation of only the endpoint tree requires mixing over compatible histories.
+
+With additional path-based eligibility conditions, let $v>0$ be the accumulated mass of eligible successes, $w$ its mass in the observation event, and $\rho$ an upper bound on unresolved mass. Completing the unresolved histories can allocate at most $\rho$ to success inside or outside the event. The conditional probability lies in $[w/(v+\rho),(w+\rho)/(v+\rho)]$. Numerical integration error is separate.
+\section*{Sources and verification}
+The first calculation is the mixed-outdegree paragraph in \texttt{E05/README.md}; the remaining calculations are sections 4--5 of \texttt{E06-6/README.md}. Both refer to the source revision\par\noindent\texttt{d351da7e89af23a164b573d0624170869d1a4b00}.\par\noindent The original executable clock and star checks are archived with \href{https://doi.org/10.5281/zenodo.24727101}{P05}. The binary laws are treated in \href{https://doi.org/10.5281/zenodo.24727362}{P03}; the related observation experiments are in \href{https://doi.org/10.5281/zenodo.24727195}{P06}. The indices are due to \href{https://doi.org/10.1093/sysbio/syac027}{Lemant et al.} and \href{https://doi.org/10.1101/2023.07.17.549219}{Noble and Verity}. AI assisted with transcription, English writing and archival checks. No independent human specialist review or end-to-end formal proof of these addenda is recorded.
+\end{document}
